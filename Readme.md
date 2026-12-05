@@ -1,35 +1,51 @@
-Project Overview
+##Project Overview
+
+
 This project focuses on cleaning and preparing the Global Superstore dataset for data analysis. The Dataset contain information about sales, customers,products, order
 ,region, shipping Method, and Business performance.
+
+
 The main purpose of this project is to improve data quality by identifying missing values, checking duplicate records,correcting data types, and standardizing 
 inconsistent information.
- Project Objectives
-Identify missing Values
-correct incorrect data types.
-Standardize column names.
-Prepare data for further analysis.
-Project Workflow
-1 Dataset inspection
-2 Data Cleaning in Excel
-3 SQL Data cleaning
-4 data Cleaning
-5 Final Cleaned dataset
-Tools Used
-Microsoft Excel :
-1 Data Inspection
-2 Missing Value identification
-3 Duplicate Checking
-4 Data Validation
-Postgresql:
-Database Management
-2 Importing Dataset
-3 Data Inspection
-4 SQL- based data cleaning
-SQL:
-1 SELECT
-2 COUNT
-3 GROUP BY
-4 NULL
+
+
+## Project Objectives
+-Identify missing Values
+-correct incorrect data types.
+-Standardize column names.
+-Prepare data for further analysis.
+
+
+##Project Workflow
+- Dataset inspection
+- Data Cleaning in Excel
+- SQL Data cleaning
+- data Cleaning
+  -Final Cleaned dataset
+
+
+##Tools Used
+##Microsoft Excel:
+- Data Inspection
+- Missing Value identification
+-Duplicate Checking
+- Data Validation
+
+
+##Postgresql:
+-Database Management
+- Importing Dataset
+- Data Inspection
+  -SQL based data cleaning
+
+
+##SQL:
+- SELECT
+-COUNT
+- GROUP BY
+  -NULL
+
+
 
 📌 Project Overview
 This project focuses on cleaning and preparing the Superstore dataset for analysis. The raw dataset contained missing values, duplicate records, inconsistent data formats, and data quality issues. The dataset was cleaned using SQL to make it suitable for reporting and dashboard creation.
